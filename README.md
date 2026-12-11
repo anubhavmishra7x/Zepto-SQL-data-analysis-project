@@ -14,43 +14,75 @@ This project demonstrates practical SQL skills and an understanding of how data 
 > Generate business insights through SQL queries.
 
 🛠️ Tools & Technologies
+
 PostgreSQL
 pgAdmin 4
 SQL
 CSV Dataset
 
 📁 Dataset Overview
+
 The dataset was sourced from [Kaggle](https://www.kaggle.com/datasets/palvinder2006/zepto-inventory-dataset/data?select=zepto_v2.csv) and was originally scraped from Zepto’s official product listings.
 
 Each row represents a product SKU (Stock Keeping Unit). The dataset contains product information, pricing details, discounts, inventory quantities, and availability status.
 
 🧾 Columns:
-- **sku_id:** Unique identifier for each product entry (Synthetic Primary Key)
+- **sku_id:** Unique product identifier 
+- **name:** Product name 
 
-- **name:** Product name as it appears on the app
+- **category:** Product category
 
-- **category:** Product category like Fruits, Snacks, Beverages, etc.
+- **mrp:** Maximum Retail Price
 
-- **mrp:** Maximum Retail Price (originally in paise, converted to ₹)
+- **discountPercent:** Discount percentage
 
-- **discountPercent:** Discount applied on MRP
-
-- **discountedSellingPrice:** Final price after discount (also converted to ₹)
+- **discountedSellingPrice:** Final selling price
 
 - **availableQuantity:** Units available in inventory
 
 - **weightInGms:** Product weight in grams
 
-- **outOfStock:** Boolean flag indicating stock availability
+- **outOfStock:**  Product availability status
 
-- **quantity:** Number of units per package (mixed with grams for loose produce)
+- **quantity:** package quantity
 
 ## 🔧 Project Workflow
 
-Here’s a step-by-step breakdown of what we do in this project:
-
 ### 1. Database & Table Creation
 We start by creating a SQL table with appropriate data types:
+1. Database Creation
+Created a PostgreSQL database and table.
+Defined appropriate data types and constraints.
+Prepared the database for CSV data import.
+2. Data Import
+Imported the CSV dataset into PostgreSQL using pgAdmin.
+Verified successful data loading.
+
+3. Exploratory Data Analysis (EDA)
+Calculated the total number of records.
+Identified distinct product categories.
+Checked for missing values.
+Analyzed product availability.
+Identified duplicate product names and multiple SKUs.
+
+4. Data Cleaning
+Identified records with invalid pricing values.
+Removed products with zero MRP or selling price where appropriate.
+Converted pricing values from paise to Indian rupees.
+Ensured consistency in the dataset.
+
+5. Business Analysis
+Performed SQL analysis to answer business-related questions:
+
+📊 Key Business Findings
+The analysis helped explore:
+
+Product pricing and discount patterns.
+Inventory availability across categories.
+Potential inventory value and revenue opportunities.
+Value-for-money products based on price per gram.
+Categories offering attractive customer discounts.
+
 
 ```sql
 CREATE TABLE zepto (
@@ -77,41 +109,6 @@ CREATE TABLE zepto (
   FROM 'data/zepto_v2.csv' WITH (FORMAT csv, HEADER true, DELIMITER ',', QUOTE '"', ENCODING 'UTF8');
 ```
 - Faced encoding issues (UTF-8 error), which were fixed by saving the CSV file using CSV UTF-8 format.
-
-### 3. 🔍 Data Exploration
-- Counted the total number of records in the dataset
-
-- Viewed a sample of the dataset to understand structure and content
-
-- Checked for null values across all columns
-
-- Identified distinct product categories available in the dataset
-
-- Compared in-stock vs out-of-stock product counts
-
-- Detected products present multiple times, representing different SKUs
-
-### 4. 🧹 Data Cleaning
-- Identified and removed rows where MRP or discounted selling price was zero
-
-- Converted mrp and discountedSellingPrice from paise to rupees for consistency and readability
-  
-### 5. 📊 Business Insights
-- Found top 10 best-value products based on discount percentage
-
-- Identified high-MRP products that are currently out of stock
-
-- Estimated potential revenue for each product category
-
-- Filtered expensive products (MRP > ₹500) with minimal discount
-
-- Ranked top 5 categories offering highest average discounts
-
-- Calculated price per gram to identify value-for-money products
-
-- Grouped products based on weight into Low, Medium, and Bulk categories
-
-- Measured total inventory weight per product category
 
 
 ## 👨‍💻 About the Author
