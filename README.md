@@ -77,11 +77,15 @@ Performed SQL analysis to answer business-related questions:
 📊 Key Business Findings
 The analysis helped explore:
 
-Product pricing and discount patterns.
-Inventory availability across categories.
-Potential inventory value and revenue opportunities.
-Value-for-money products based on price per gram.
-Categories offering attractive customer discounts.
+1.Product pricing and discount patterns.
+
+2.Inventory availability across categories.
+
+3.Potential inventory value and revenue opportunities.
+
+4.Value-for-money products based on price per gram.
+
+5.Categories offering attractive customer discounts.
 
 
 ```sql
@@ -112,6 +116,10 @@ CREATE TABLE zepto (
 
 
 ## 👨‍💻 About the Author
-Hey, I’m Anubhav Mishra — aspriring Data Analyst & Sportsperson.
+Hi, I'm Anubhav Mishra, an aspiring Data Analyst and sportsperson.
+
+I'm passionate about working with data, solving business problems, and developing my analytical skills.
+
+I'm currently building my skills in SQL, Excel, Python, and data visualization while working on practical projects.
 
 
