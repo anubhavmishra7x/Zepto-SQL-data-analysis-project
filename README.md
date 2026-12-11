@@ -1,24 +1,28 @@
-# 🛒 Zepto E-commerce SQL Data Analyst Portfolio Project
-This is a complete, real-world data analyst portfolio project based on an e-commerce inventory dataset scraped from [Zepto](https://www.zeptonow.com/) — one of India’s fastest-growing quick-commerce startups. This project simulates real analyst workflows, from raw data exploration to business-focused data analysis.
+# 🛒 Zepto E-commerce SQL Data Analysis Project
+This project focuses on analyzing an e-commerce inventory dataset inspired by Zepto using SQL and PostgreSQL.
 
+The objective is to explore product inventory, analyze pricing and discounts, clean raw data, and generate meaningful business insights using SQL queries.
 
+This project demonstrates practical SQL skills and an understanding of how data analysis can support business decision-making in the e-commerce and retail industry.
 
-## 📌 Project Overview
+ 📌 Project Overview
 
-The goal is to simulate how actual data analysts in the e-commerce or retail industries work behind the scenes to use SQL to:
+> Explore and understand the structure of an e-commerce inventory dataset.
+> Identify missing values, duplicate records, and pricing inconsistencies.
+> Perform data cleaning and transformation using SQL.
+> Analyze product availability, pricing, discounts, and inventory.
+> Generate business insights through SQL queries.
 
-✅ Set up a messy, real-world e-commerce inventory **database**
+🛠️ Tools & Technologies
+PostgreSQL
+pgAdmin 4
+SQL
+CSV Dataset
 
-✅ Perform **Exploratory Data Analysis (EDA)** to explore product categories, availability, and pricing inconsistencies
+📁 Dataset Overview
+The dataset was sourced from [Kaggle](https://www.kaggle.com/datasets/palvinder2006/zepto-inventory-dataset/data?select=zepto_v2.csv) and was originally scraped from Zepto’s official product listings.
 
-✅ Implement **Data Cleaning** to handle null values, remove invalid entries, and convert pricing from paise to rupees
-
-✅ Write **business-driven SQL queries** to derive insights around **pricing, inventory, stock availability, revenue** and more
-
-## 📁 Dataset Overview
-The dataset was sourced from [Kaggle](https://www.kaggle.com/datasets/palvinder2006/zepto-inventory-dataset/data?select=zepto_v2.csv) and was originally scraped from Zepto’s official product listings. It mimics what you’d typically encounter in a real-world e-commerce inventory system.
-
-Each row represents a unique SKU (Stock Keeping Unit) for a product. Duplicate product names exist because the same product may appear multiple times in different package sizes, weights, discounts, or categories to improve visibility – exactly how real catalog data looks.
+Each row represents a product SKU (Stock Keeping Unit). The dataset contains product information, pricing details, discounts, inventory quantities, and availability status.
 
 🧾 Columns:
 - **sku_id:** Unique identifier for each product entry (Synthetic Primary Key)
